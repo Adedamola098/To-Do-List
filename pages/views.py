@@ -27,7 +27,7 @@ def edit_task(request, id):
             form.save()
             return redirect('home')  
     else:
-        form = to_doForm(instance=task)
+        form = to_doForm(instance=task) 
         context = {
             'form': form, 
             'task': task
